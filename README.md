@@ -4,8 +4,7 @@ Une application web de trombinoscope inspirée des *Yearbooks* américains, dév
 
 Chaque élève dispose d'une fiche avec sa photo, son nom, sa classe et sa citation personnelle. Les administrateurs peuvent gérer l'annuaire de manière entièrement dynamique.
 
-[La maquette](https://www.figma.com/design/ZNUnhXznAcsiR30PAlMUPO/trombinoscope?node-id=0-1&p=f)
----
+[Consulter la maquette Figma](https://www.figma.com/design/ZNUnhXznAcsiR30PAlMUPO/trombinoscope?node-id=0-1&p=f)
 
 ## Fonctionnalités
 
@@ -14,8 +13,6 @@ Chaque élève dispose d'une fiche avec sa photo, son nom, sa classe et sa citat
 - **Filtrage par niveau** — afficher uniquement les élèves d'une promotion (B1, B2, B3…)
 - **Interface d'administration** — espace dédié pour ajouter et gérer les profils
 - **UI personnalisée** — design moderne
-
----
 
 ## Stack technique
 
@@ -26,8 +23,6 @@ Chaque élève dispose d'une fiche avec sa photo, son nom, sa classe et sa citat
 | Base de données | MySQL |
 | Outils | Figma (maquettes), Laragon |
 
----
-
 ## Structure de la base de données
 
 Le schéma suit une approche **Merise** avec les entités principales :
@@ -35,16 +30,12 @@ Le schéma suit une approche **Merise** avec les entités principales :
 - `etudiants` — informations personnelles + chemin vers la photo + citation
 - `classes` — niveaux de promotion (B1, B2, B3…)
 
----
-
 ## Équipe & Répartition
 
 | | Baptiste Marchand | Justine Franconville |
 |---|---|---|
 | GitHub | [@MarchandBaptiste](https://github.com/MarchandBaptiste) | [@justfrancon-alt](https://github.com/justfrancon-alt) |
 | Rôle | Architecture BDD, backend PHP/PDO, intégration frontend, upload, sessions, administration, design UI | Direction artistique, charte graphique |
-
----
 
 ## Contexte
 
