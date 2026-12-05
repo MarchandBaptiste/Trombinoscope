@@ -27,8 +27,7 @@ Chaque élève dispose d'une fiche avec sa photo, son nom, sa classe et sa citat
 
 Le schéma suit une approche **Merise** avec les entités principales :
 
-- `etudiants` — informations personnelles + chemin vers la photo + citation
-- `classes` — niveaux de promotion (B1, B2, B3…)
+![Merise](/source/database/schéma_db.png)
 
 ## Équipe & Répartition
 
@@ -37,12 +36,8 @@ Le schéma suit une approche **Merise** avec les entités principales :
 | GitHub | [@MarchandBaptiste](https://github.com/MarchandBaptiste) | [@justfrancon-alt](https://github.com/justfrancon-alt) |
 | Rôle | Architecture BDD, backend PHP/PDO, intégration frontend, upload, sessions, administration, design UI | Direction artistique, charte graphique |
 
-## Contexte
-
-Projet réalisé en **première année Bachelor Développement** à [La Manu](https://la-manu.fr) — Amiens.
-
 ## Pour tester le mode Administrateur 
 
 Identifiant / Login : admin
 
-Mot de passe : Vyurthfbc6rz:
+Mot de passe : Admin@1234!
